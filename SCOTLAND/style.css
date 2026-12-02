@@ -1,0 +1,31 @@
+.container{
+    display: flex;
+}
+h1{
+    color: #005EB8;
+    flex: 1;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 300%;
+}
+nav{
+  padding:5px
+}
+nav a{
+    font-family: serif;
+    background-color: #97CBDC;
+    color:black;
+    margin:0 10px 0 10px;
+    display:inline-block;
+    width:23%;
+    text-align:center;
+    text-decoration: none;
+}
+nav a:hover{
+  border-bottom: 2px solid #7bb0c2;
+}
+ol{
+    font-family: serif;
+    color: #005EB8;
+    font-size: 30px;
+}
