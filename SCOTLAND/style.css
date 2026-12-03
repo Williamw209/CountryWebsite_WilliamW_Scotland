@@ -24,8 +24,29 @@ nav a{
 nav a:hover{
   border-bottom: 2px solid #7bb0c2;
 }
-ol{
+div li{
     font-family: serif;
     color: #005EB8;
-    font-size: 30px;
+    font-size: 14px;
+    flex: 1;
+}
+#body img{
+    flex: 1;
+}
+#body p{
+    flex: 1;
+    padding: 9px;
+}
+img{
+    height: 400px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: #005EB8 5px 5px;
+}
+p{
+    font-size: 25px;
+    color: #005EB8;
+}
+#lower{
+    flex: 1;
 }
