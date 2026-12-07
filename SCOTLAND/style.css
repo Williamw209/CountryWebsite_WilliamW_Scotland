@@ -50,3 +50,11 @@ p{
 #lower{
     flex: 1;
 }
+#footer p{
+    font-size: 14px;
+    margin: 20px auto;
+    padding: 5px;
+    border-style: solid;
+    border-color: #005EB8;
+    box-shadow: 5px 5px #3a70a3;
+}
