@@ -3,10 +3,23 @@
 }
 h1{
     color: #005EB8;
-    flex: 1;
+    margin: 20px auto;
+    padding: 5px;
+    border-style: solid;
+    border-color: #005EB8;
+    box-shadow: 5px 5px #3a70a3;
     text-align: center;
     font-family: Roboto;
     font-size: 300%;
+}
+h1:hover{
+    text-decoration: underline;
+}
+p:hover{
+    font-style: italic;
+}
+ol:hover{
+    text-decoration: underline;
 }
 nav{
   padding:5px
@@ -34,14 +47,19 @@ div li{
     flex: 1;
 }
 #body p{
-    flex: 2;
+    flex: 1;
     padding: 9px;
+    border-style: dashed;
+    border-color: #3a70a3;
+
 }
 img{
     height: 400px;
     width: 300px;
     border-radius: 10px;
     box-shadow: #005EB8 5px 5px;
+    align-items: center;
+    justify-content: center;
 }
 p{
     font-size: 25px;
