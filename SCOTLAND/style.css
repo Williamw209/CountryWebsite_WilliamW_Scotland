@@ -21,6 +21,14 @@ p:hover{
 ol:hover{
     text-decoration: underline;
 }
+#list{
+    margin: 20px auto;
+    border-style: dotted;
+    border-color: #3a70a3;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+}
 nav{
   padding:5px
 }
@@ -49,9 +57,9 @@ div li{
 #body p{
     flex: 1;
     padding: 9px;
-    border-style: dashed;
+    border-style: solid;
     border-color: #3a70a3;
-
+    border-radius: 10px;
 }
 img{
     height: 400px;
@@ -60,6 +68,7 @@ img{
     box-shadow: #005EB8 5px 5px;
     align-items: center;
     justify-content: center;
+    margin: 30px auto;
 }
 p{
     font-size: 25px;
@@ -75,4 +84,22 @@ p{
     border-style: solid;
     border-color: #005EB8;
     box-shadow: 5px 5px #3a70a3;
+}
+#gallery img{
+    height: 150px;
+    width: 150px;
+    margin: 50px 50px;
+}
+#gallery{
+    justify-content: center;
+    align-items: center;
+}
+#gallery2 img{
+    height: 200px;
+    width: 200px;
+    margin: 35px 35px;
+}
+#gallery2{
+    justify-content: center;
+    align-items: center;
 }
