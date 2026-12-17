@@ -58,8 +58,9 @@ div li{
     flex: 1;
     padding: 9px;
     border-style: solid;
-    border-color: #3a70a3;
+    border-color: #005EB8;
     border-radius: 10px;
+    margin: 40px auto;
 }
 img{
     height: 400px;
